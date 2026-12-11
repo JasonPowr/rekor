@@ -9,7 +9,7 @@ spec:
     - name: source
   steps:
     - name: run-tests
-      image: registry.access.redhat.com/ubi9/go-toolset@sha256:9666cdca1df0003f60b5bf3862b58a910df5753ba7bd166a2117b044b29450cb
+      image: registry.access.redhat.com/ubi9/go-toolset@sha256:bf75869c73cb99363568206518303639d7d333ca2a0300705079a68f17098523
       workingDir: $(workspaces.source.path)/source
       script: |
         #!/usr/bin/env sh
